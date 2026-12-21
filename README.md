@@ -24,7 +24,7 @@ After that the mod updates itself: a new version is downloaded in the background
 ## What it does
 
 - **HUDs:** collection tracker with Elite ranks and items per hour, collection race, scoreboard, inventory, music with
-  synced lyrics, minion time warp, Social XP, tracked players, stalking, Rift Weight and more. All movable and
+  synced lyrics, minion time warp, Social XP, tracked players, stalking, Rift Weight, a Vampiric Melon counter and more. All movable and
   scalable in the GUI editor.
 - **Menus:** inventory screen, storage overlay, wardrobe, profile viewer and every chest menu in the same style.
 - **Visuals:** rift sky, main menu, Better F3, viewmodel, particle trails, glow borders, frame blending.
