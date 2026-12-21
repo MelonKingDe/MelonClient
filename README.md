@@ -1,6 +1,6 @@
 # MelonClient
 
-A client-side Fabric mod for **Hypixel SkyBlock**, for **Minecraft 26.3 and 26.4**.
+A client-side Fabric mod for **Hypixel SkyBlock**, for **Minecraft 26.2, 26.3 and 26.4**.
 
 ## Downloads
 
@@ -9,8 +9,7 @@ A client-side Fabric mod for **Hypixel SkyBlock**, for **Minecraft 26.3 and 26.4
 | **MelonClient** (mod) | ![mod](https://img.shields.io/github/v/release/MelonKingDe/MelonClient?filter=v*&label=mod&color=2BD67B) | [Latest release](https://github.com/MelonKingDe/MelonClient/releases/latest) |
 | **MelonClient Companion** (Android app) | ![app](https://img.shields.io/github/v/release/MelonKingDe/MelonClient?filter=app-v*&label=app&color=2BD67B) | [MelonClient-Companion.apk](https://github.com/MelonKingDe/MelonClient/releases/latest/download/MelonClient-Companion.apk) |
 
-Every release has one jar per Minecraft version: take the one that ends with your version (`+26.3` or `+26.4`).
-26.2 is no longer supported; the last version for it is 4.9.9.
+Every release has one jar per Minecraft version: take the one that ends with your version (`+26.2`, `+26.3` or `+26.4`).
 
 ## Install
 
