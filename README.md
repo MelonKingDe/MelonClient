@@ -25,6 +25,8 @@ After that the mod updates itself: a new version is downloaded in the background
 - **Melon Sense:** MelonClient learns how you play. *Next* shows the command you usually use now and runs it with one
   key, *My day* is a daily list that writes itself, *While you were away* sums up what you missed. All of it stays on
   your computer.
+- **Daily goals:** 1,000 of an item every day, for example. What you got on top today comes off tomorrow's goal, what was
+  missing comes on top, and a HUD shows what is left (`/mc goals`).
 - **Lag detective and crash doctor:** who is to blame for the lag (the server, your connection, your PC, which mod),
   and which mod crashed the game, in plain words.
 - **Safety:** scam shield for the chat, price guard for the Auction House, item protection.
@@ -34,7 +36,7 @@ After that the mod updates itself: a new version is downloaded in the background
 - **Menus:** inventory screen, storage overlay, wardrobe, profile viewer and every chest menu in the same style.
 - **Visuals:** rift sky, main menu, Better F3, viewmodel, particle trails, glow borders, frame blending.
 - **Chat:** split chat with tabs, chat heads, search, translator, highlights, stacked duplicates and more.
-- **Settings:** 62 cards in 9 categories, a search that finds every option, undo, and setups you can share as a code.
+- **Settings:** 63 cards in 9 categories, a search that finds every option, undo, and setups you can share as a code.
 - **Tools:** command keybinds, inventory buttons, auto updates, the Android companion app with push notifications.
 
 ## Privacy
