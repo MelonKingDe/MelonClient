@@ -31,9 +31,9 @@ After that the mod updates itself: a new version is downloaded in the background
   and which mod crashed the game, in plain words.
 - **Safety:** scam shield for the chat, price guard for the Auction House, item protection.
 - **HUDs:** collection tracker with Elite ranks and items per hour, collection race (also against wiped players, who are
-  still on the leaderboard in the game), scoreboard, inventory, music with synced lyrics, minion time warp, Social XP,
-  tracked players, stalking, Rift Weight, a Vampiric Melon counter and more. All movable and scalable in the HUD editor,
-  "Tidy up" sorts them for you.
+  still on the leaderboard in the game) with a graph from the last hour up to all time, scoreboard, inventory, music with
+  synced lyrics, minion time warp, Social XP, tracked players, stalking, Rift Weight, a Vampiric Melon counter and more.
+  All movable and scalable in the HUD editor, "Tidy up" sorts them for you.
 - **Menus:** inventory screen, storage overlay, wardrobe, profile viewer and every chest menu in the same style.
 - **Visuals:** rift sky, main menu, Better F3, viewmodel, particle trails, glow borders, frame blending.
 - **Chat:** split chat with tabs, chat heads, search, translator, highlights, stacked duplicates and more.
